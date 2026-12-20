@@ -1,5 +1,5 @@
-const [posts, setPosts] = ();
-const [toPosts, settoPosts] = ();
+const [posts, setPosts] = useState([]);
+const [toPosts, settoPosts] = useState([]);
 
 
   if (toPosts) return <p>Make a post for it to run!</p>;
@@ -15,3 +15,4 @@ const [toPosts, settoPosts] = ();
         </p>
     </div>
   );
+ 
