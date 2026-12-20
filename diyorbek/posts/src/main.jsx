@@ -1,3 +1,5 @@
+import React, { useState } from "react";
+
 const [posts, setPosts] = useState([]);
 const [toPosts, settoPosts] = useState([]);
 
